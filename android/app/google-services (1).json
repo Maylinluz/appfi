@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602409130510",
+    "project_id": "appfi-c78ac",
+    "storage_bucket": "appfi-c78ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602409130510:android:c6d04f68b11e88953c7a5f",
+        "android_client_info": {
+          "package_name": "com.example.appfiestaas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9Uj1Sv6vN32xvZxxoKfVc9D_D9wU1heo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
